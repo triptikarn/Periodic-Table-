@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Periodic Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="controls">
+  <button class="is-active toggle" id="table">TABLE</button>
+  <button class="toggle" id="sphere">SPHERE</button>
+  <button class="toggle" id="helix">HELIX</button>
+  <button class="toggle" id="grid">GRID</button>
+</div>
+
+<div id="scene">
+  <div id="scene-content" data-layout="table"></div>
+</div>
+
+<div class="credits">
+  3D Periodic Table &nbsp;·&nbsp; Press <kbd>Esc</kbd> to collapse
+</div>
+
+<template id="element-tpl">
+  <button class="element" data-color="0">
+    <div class="element-number"></div>
+    <div class="element-symbol"></div>
+    <div class="element-title"></div>
+    <div class="element-description"></div>
+  </button>
+</template>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
